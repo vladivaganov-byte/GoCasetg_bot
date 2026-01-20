@@ -1,0 +1,12 @@
+telegram-case-platform/
+ ├─ bot/
+ │   └─ bot.py
+ ├─ backend/
+ │   ├─ main.py
+ │   ├─ database.py
+ │   ├─ models.py
+ │   ├─ logic.py
+ │   └─ requirements.txt
+ ├─ web/
+ │   └─ index.html
+ └─ .env.example
